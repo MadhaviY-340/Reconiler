@@ -55,15 +55,4 @@ bench --site [site-name] install-app reconciler
   ### Summary Report
   Here you can find tax account head wise summary
   ![photo_2021-04-21_21-43-49](https://user-images.githubusercontent.com/36359901/115586963-c076f300-a2ea-11eb-9e42-fa04ed008bd1.jpg)
-
-## Dependencies
-
-1. [Frappe](https://github.com/frappe/frappe)
-2. [ERPNext](https://github.com/frappe/erpnext)
-3. [Additional dependencies - V14: India Compliance)](https://github.com/resilient-tech/india-compliance)
-
-## TODO
-1. [Next Iteration Fixes](https://github.com/aerele/reconciler/issues/5)
-2. [Known Issues](https://github.com/aerele/reconciler/issues/11)
-
-### Show some ❤️ by starring :star: :arrow_up: our repo!
+  
